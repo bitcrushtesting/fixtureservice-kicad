@@ -26,8 +26,8 @@
   ],
   "versions": [
     {
-      "version": "0.1.2",
-      "status": "testing",
+      "version": "0.2.0",
+      "status": "stable",
       "kicad_version": "9.0",
       "runtime": "ipc"
     }
