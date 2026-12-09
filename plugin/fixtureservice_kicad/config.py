@@ -14,10 +14,9 @@ from . import __version__
 PLUGIN_ID = "com.bitcrushtesting.fixture-service"
 PRODUCTION_URL = "https://bitcrushtesting.com"
 STAGING_URL = "https://staging.bitcrushtesting.com"
-# Staging until the service launches: payments there run in test mode, so an
-# order placed from the plugin costs nothing. Switch to PRODUCTION_URL in the
-# release that goes with the launch.
-DEFAULT_BASE_URL = STAGING_URL
+# The live service, from the launch release (0.2.0) on. Staging, where
+# payments run in test mode, is reached through FIXTURESERVICE_URL below.
+DEFAULT_BASE_URL = PRODUCTION_URL
 
 # A developer setting, not a user one: there is deliberately no field in the
 # UI that sends a board to another host. A local `npm run dev:all`

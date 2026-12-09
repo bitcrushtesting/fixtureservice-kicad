@@ -16,10 +16,10 @@ browser to order.
   [bitcrushtesting.com](https://bitcrushtesting.com), which reads it, answers
   and deletes the file. Nothing is stored unless you save a quote in the
   browser. See the [privacy page](https://bitcrushtesting.com/privacy).
-- **Staging for now.** Until the service launches, the plugin talks to
-  `https://staging.bitcrushtesting.com`, where payments run in test mode and
-  no order is real. The launch release switches `DEFAULT_BASE_URL` in
-  `config.py` to production.
+- **The live service.** From 0.2.0 the plugin talks to
+  `https://bitcrushtesting.com`, so a quote is binding and an order is real.
+  Developers reach staging, where payments run in test mode, through
+  `FIXTURESERVICE_URL` (see below).
 
 ## Requirements
 
